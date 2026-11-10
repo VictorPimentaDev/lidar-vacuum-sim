@@ -1,0 +1,661 @@
+{
+  "verified_on": "2026-11-06",
+  "scope": "Leitura autorizada pelo conector; sem clone, escrita remota ou arquivos-fonte copiados.",
+  "status": "BLOCKED_IDENTITY_AND_RIGHTS",
+  "repository": {
+    "name": "insper-classroom/projeto-final-enzolagameplays",
+    "visibility": "private",
+    "default_branch": "main"
+  },
+  "license": {
+    "private": true,
+    "license": null,
+    "is_template": false,
+    "template_repository": null
+  },
+  "head": "6db91abd5d537bd386dd24d5201145780c6ba295",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "4e76b903973c615b3e1148daaec6b235e3eb48fe",
+      "size": 23
+    },
+    {
+      "path": "README.md",
+      "sha": "4ac3fc666fc4264e2e82b9fe2420a6712f7b1887",
+      "size": 375
+    },
+    {
+      "path": "astar.py",
+      "sha": "d609ba4673073a0661d74b9ced55f4a5bfa6b4ab",
+      "size": 10854
+    },
+    {
+      "path": "map1.pgm",
+      "sha": "5adcab22d2980aae333a821036bc282cc9e93157",
+      "size": 11010
+    },
+    {
+      "path": "map2.pgm",
+      "sha": "e0a60032d946937ab8c8391a345da754fbb28845",
+      "size": 11010
+    },
+    {
+      "path": "map3.pgm",
+      "sha": "b07dce96623d8c7655c547410ece422078d74c9c",
+      "size": 11010
+    },
+    {
+      "path": "map4.pgm",
+      "sha": "ecd60c0433566f25b10c9771d29a879684bed479",
+      "size": 11010
+    },
+    {
+      "path": "map5.pgm",
+      "sha": "2961ef2d1e2e8457fecde2a1b6a0ead925771b90",
+      "size": 11010
+    },
+    {
+      "path": "map6.pgm",
+      "sha": "79b6cc96a55347d74103078226468ebeceeff65f",
+      "size": 490015
+    },
+    {
+      "path": "map7.pgm",
+      "sha": "80fb4cf9cb2a0bf5e9621e8f05b33ba349b2ced8",
+      "size": 490015
+    },
+    {
+      "path": "map8.pgm",
+      "sha": "63cbb043e5444e52341d65c999de3f839e136b12",
+      "size": 250015
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "1c3ad1fbfc7b25acef3b41f1c9b65dc4a4f0c30d",
+      "size": 46
+    },
+    {
+      "path": "resultado_astar.png",
+      "sha": "298eb22fd6bb1703232c1a26d96e8bf4a394a697",
+      "size": 92568
+    }
+  ],
+  "commits": [
+    {
+      "sha": "6db91abd5d537bd386dd24d5201145780c6ba295",
+      "author_login": "VictorPimentaDev",
+      "committer_login": "VictorPimentaDev",
+      "date": "2025-11-05T11:06:21Z",
+      "message": "co authored enzola gameplay",
+      "parents": [
+        "60087bb0100d3cdb72586bf6a49e9f2929d76ccf"
+      ]
+    },
+    {
+      "sha": "60087bb0100d3cdb72586bf6a49e9f2929d76ccf",
+      "author_login": "VictorPimentaDev",
+      "committer_login": "VictorPimentaDev",
+      "date": "2025-11-03T13:11:22Z",
+      "message": "teste com angulação de saida",
+      "parents": [
+        "6b4236eb3c287eea87fc78e98c72384c01b5f4ee"
+      ]
+    },
+    {
+      "sha": "6b4236eb3c287eea87fc78e98c72384c01b5f4ee",
+      "author_login": "VictorPimentaDev",
+      "committer_login": "VictorPimentaDev",
+      "date": "2025-11-03T12:12:32Z",
+      "message": "rodando teste 1",
+      "parents": [
+        "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+      ]
+    },
+    {
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43",
+      "author_login": "VictorPimentaDev",
+      "committer_login": "VictorPimentaDev",
+      "date": "2025-11-03T11:54:55Z",
+      "message": "Parece que o D está correto",
+      "parents": [
+        "569f46a373add0194275ca18ff7b129ad0d5d17f"
+      ]
+    },
+    {
+      "sha": "569f46a373add0194275ca18ff7b129ad0d5d17f",
+      "author_login": "github-classroom[bot]",
+      "committer_login": "web-flow",
+      "date": "2025-11-03T11:13:32Z",
+      "message": "add deadline",
+      "parents": [
+        "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+      ]
+    },
+    {
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc",
+      "author_login": "github-classroom[bot]",
+      "committer_login": "web-flow",
+      "date": "2025-10-28T16:09:15Z",
+      "message": "Initial commit",
+      "parents": []
+    }
+  ],
+  "changes": [
+    {
+      "sha": "6db91abd5d537bd386dd24d5201145780c6ba295",
+      "files": [
+        {
+          "name": "astar.py",
+          "status": "modified",
+          "additions": 4,
+          "deletions": 4,
+          "hunks": [
+            "@@ -292,10 +292,10 @@"
+          ]
+        },
+        {
+          "name": "map6.pgm",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0,
+          "hunks": []
+        },
+        {
+          "name": "map7.pgm",
+          "status": "added",
+          "additions": 4,
+          "deletions": 0,
+          "hunks": []
+        },
+        {
+          "name": "map8.pgm",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0,
+          "hunks": []
+        },
+        {
+          "name": "resultado_astar.png",
+          "status": "modified",
+          "additions": 0,
+          "deletions": 0,
+          "hunks": []
+        }
+      ]
+    },
+    {
+      "sha": "60087bb0100d3cdb72586bf6a49e9f2929d76ccf",
+      "files": [
+        {
+          "name": "astar.py",
+          "status": "modified",
+          "additions": 24,
+          "deletions": 3,
+          "hunks": [
+            "@@ -43,6 +43,11 @@",
+            "@@ -149,21 +154,35 @@",
+            "@@ -274,7 +293,9 @@"
+          ]
+        }
+      ]
+    },
+    {
+      "sha": "6b4236eb3c287eea87fc78e98c72384c01b5f4ee",
+      "files": [
+        {
+          "name": "astar.py",
+          "status": "modified",
+          "additions": 57,
+          "deletions": 22,
+          "hunks": [
+            "@@ -12,6 +12,7 @@",
+            "@@ -174,8 +175,8 @@",
+            "@@ -194,29 +195,63 @@",
+            "@@ -239,7 +274,7 @@"
+          ]
+        },
+        {
+          "name": "resultado_astar.png",
+          "status": "modified",
+          "additions": 0,
+          "deletions": 0,
+          "hunks": []
+        }
+      ]
+    },
+    {
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43",
+      "files": [
+        {
+          "name": "astar.py",
+          "status": "modified",
+          "additions": 114,
+          "deletions": 76,
+          "hunks": [
+            "@@ -9,13 +9,6 @@",
+            "@@ -33,95 +26,149 @@",
+            "@@ -140,18 +187,14 @@",
+            "@@ -179,12 +222,6 @@",
+            "@@ -200,6 +237,7 @@"
+          ]
+        },
+        {
+          "name": "resultado_astar.png",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0,
+          "hunks": []
+        }
+      ]
+    },
+    {
+      "sha": "569f46a373add0194275ca18ff7b129ad0d5d17f",
+      "files": [
+        {
+          "name": "README.md",
+          "status": "modified",
+          "additions": 1,
+          "deletions": 0,
+          "hunks": [
+            "@@ -1,3 +1,4 @@"
+          ]
+        }
+      ]
+    },
+    {
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc",
+      "files": [
+        {
+          "name": ".gitignore",
+          "status": "added",
+          "additions": 2,
+          "deletions": 0,
+          "hunks": [
+            "@@ -0,0 +1,2 @@"
+          ]
+        },
+        {
+          "name": "README.md",
+          "status": "added",
+          "additions": 5,
+          "deletions": 0,
+          "hunks": [
+            "@@ -0,0 +1,5 @@"
+          ]
+        },
+        {
+          "name": "astar.py",
+          "status": "added",
+          "additions": 209,
+          "deletions": 0,
+          "hunks": [
+            "@@ -0,0 +1,209 @@"
+          ]
+        },
+        {
+          "name": "map1.pgm",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0,
+          "hunks": []
+        },
+        {
+          "name": "map2.pgm",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0,
+          "hunks": []
+        },
+        {
+          "name": "map3.pgm",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0,
+          "hunks": []
+        },
+        {
+          "name": "map4.pgm",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0,
+          "hunks": []
+        },
+        {
+          "name": "map5.pgm",
+          "status": "added",
+          "additions": 0,
+          "deletions": 0,
+          "hunks": []
+        },
+        {
+          "name": "requirements.txt",
+          "status": "added",
+          "additions": 5,
+          "deletions": 0,
+          "hunks": [
+            "@@ -0,0 +1,5 @@"
+          ]
+        }
+      ]
+    }
+  ],
+  "astar_line_provenance": [
+    {
+      "start": 1,
+      "end": 14,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 15,
+      "end": 15,
+      "sha": "6b4236eb3c287eea87fc78e98c72384c01b5f4ee"
+    },
+    {
+      "start": 16,
+      "end": 29,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 30,
+      "end": 35,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 36,
+      "end": 36,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 37,
+      "end": 45,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 46,
+      "end": 50,
+      "sha": "60087bb0100d3cdb72586bf6a49e9f2929d76ccf"
+    },
+    {
+      "start": 51,
+      "end": 54,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 55,
+      "end": 58,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 59,
+      "end": 60,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 61,
+      "end": 61,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 62,
+      "end": 67,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 68,
+      "end": 70,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 71,
+      "end": 71,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 72,
+      "end": 72,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 73,
+      "end": 75,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 76,
+      "end": 79,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 80,
+      "end": 121,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 122,
+      "end": 125,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 126,
+      "end": 126,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 127,
+      "end": 128,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 129,
+      "end": 129,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 130,
+      "end": 130,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 131,
+      "end": 139,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 140,
+      "end": 142,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 143,
+      "end": 143,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 144,
+      "end": 144,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 145,
+      "end": 153,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 154,
+      "end": 156,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 157,
+      "end": 157,
+      "sha": "60087bb0100d3cdb72586bf6a49e9f2929d76ccf"
+    },
+    {
+      "start": 158,
+      "end": 158,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 159,
+      "end": 160,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 161,
+      "end": 163,
+      "sha": "60087bb0100d3cdb72586bf6a49e9f2929d76ccf"
+    },
+    {
+      "start": 164,
+      "end": 165,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 166,
+      "end": 166,
+      "sha": "60087bb0100d3cdb72586bf6a49e9f2929d76ccf"
+    },
+    {
+      "start": 167,
+      "end": 170,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 171,
+      "end": 172,
+      "sha": "60087bb0100d3cdb72586bf6a49e9f2929d76ccf"
+    },
+    {
+      "start": 173,
+      "end": 174,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 175,
+      "end": 182,
+      "sha": "60087bb0100d3cdb72586bf6a49e9f2929d76ccf"
+    },
+    {
+      "start": 183,
+      "end": 184,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 185,
+      "end": 185,
+      "sha": "60087bb0100d3cdb72586bf6a49e9f2929d76ccf"
+    },
+    {
+      "start": 186,
+      "end": 187,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 188,
+      "end": 196,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 197,
+      "end": 198,
+      "sha": "6b4236eb3c287eea87fc78e98c72384c01b5f4ee"
+    },
+    {
+      "start": 199,
+      "end": 209,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 210,
+      "end": 211,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 212,
+      "end": 213,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 214,
+      "end": 214,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 215,
+      "end": 216,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 217,
+      "end": 217,
+      "sha": "6b4236eb3c287eea87fc78e98c72384c01b5f4ee"
+    },
+    {
+      "start": 218,
+      "end": 218,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 219,
+      "end": 234,
+      "sha": "6b4236eb3c287eea87fc78e98c72384c01b5f4ee"
+    },
+    {
+      "start": 235,
+      "end": 236,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 237,
+      "end": 238,
+      "sha": "6b4236eb3c287eea87fc78e98c72384c01b5f4ee"
+    },
+    {
+      "start": 239,
+      "end": 239,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 240,
+      "end": 273,
+      "sha": "6b4236eb3c287eea87fc78e98c72384c01b5f4ee"
+    },
+    {
+      "start": 274,
+      "end": 293,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    },
+    {
+      "start": 294,
+      "end": 294,
+      "sha": "6d543813cc8d8a7e0292e8d1aa4b80eb4f1c9e43"
+    },
+    {
+      "start": 295,
+      "end": 298,
+      "sha": "6db91abd5d537bd386dd24d5201145780c6ba295"
+    },
+    {
+      "start": 299,
+      "end": 303,
+      "sha": "2f6ca91a502ee11bfb7ff0cb150261c5bca2a5dc"
+    }
+  ],
+  "astar_static_audit": {
+    "lineCount": 304,
+    "mentionsLidar": false,
+    "mentionsSimulators": false,
+    "licenseOrAuthorshipLineNumbers": [],
+    "imported_libraries": [
+      "heapq",
+      "numpy",
+      "cv2",
+      "matplotlib.pyplot",
+      "scipy.ndimage",
+      "math"
+    ],
+    "lineCountNote": "304 segmentos ao separar por newline: 303 linhas e um segmento vazio após a quebra final."
+  },
+  "caveat": "Commit e última alteração de linha não comprovam autoria intelectual. Bot não identifica autor humano do template. Identidade/noreply do coautor e permissões não confirmadas."
+}
